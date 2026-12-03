@@ -1,7 +1,7 @@
-## <p align="center"> AlexHyperGG Subjujaka / ArchangelSec 
-## <p align="center"> AlexHyperGG Von Subjujaka 
+## <p align="center"> Moragore / ArchangelSec 
+## <p align="center"> (X) 
 
-<p align="center"> My Name Is Alex. I'm A Depressed, Atheist, Anarchist Bisexual Palestinian Femboy Programmer / Coder And Hacker. 
+<p align="center"> My Name Is Moragore. I'm A Depressed, Atheist, Anarchist Bisexual Palestinian Femboy Programmer / Coder And Hacker. 
 
 ## <p align="center"> About Me 
 
