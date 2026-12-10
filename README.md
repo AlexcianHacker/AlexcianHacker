@@ -13,7 +13,7 @@ I'm A Gamer And I Like Debian Linux, Alpine Linux, Devuan Linux, Visual Studio C
 
 ## <p align="center"> Hacking / CyberSecurity 
 
-<p align="center"> I Founded And Used To Lead The Alexcían Empire (AE) & I Also Used To Lead Chaos Gang (CG) & The Legions Of The Archangels (LOTA) 
+<p align="center"> I Founded And Used To Lead AE, I Also Used To Lead LOTA. 
 
 ## <p align="center"> Notes / Miscellaneous Items 
 
